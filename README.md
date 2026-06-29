@@ -1,98 +1,96 @@
-# Portfolio — Douaa Yazidi
+# Douaa Yazidi — Portfolio
 
-Site portfolio personnel de Douaa Yazidi, Consultante Web Full-Stack.
+Personal portfolio of **Douaa Yazidi**, Full-Stack Web Consultant specializing in WordPress, PHP, React.js, and Node.js. Built as a fast, bilingual (EN/FR), light/dark single-page application.
 
-**Stack :** React 18 + Vite + Tailwind CSS + Framer Motion
-
----
-
-## Démarrage rapide
-
-```bash
-npm install
-npm run dev
-```
-
-Le site est accessible sur `http://localhost:5173`
+**Live site:** _add your production URL here once deployed_
 
 ---
 
-## Scripts disponibles
+## Overview
 
-| Commande | Description |
+A single-page React application presenting Douaa's profile, professional experience, technical expertise, project portfolio, freelance services, and contact information — designed to read like a premium, recruiter-friendly profile rather than a static CV.
+
+## Tech Stack
+
+| Layer | Technology |
 |---|---|
-| `npm run dev` | Serveur de développement avec hot-reload |
-| `npm run build` | Build de production dans `dist/` |
-| `npm run preview` | Prévisualisation du build de production |
+| Framework | [React 18](https://react.dev/) + [Vite](https://vitejs.dev/) |
+| Styling | [Tailwind CSS](https://tailwindcss.com/) (class-based dark mode) |
+| Animation | [Framer Motion](https://www.framer.com/motion/) |
+| Icons | [Lucide React](https://lucide.dev/) |
+| State | React Context API (no external state library) |
+| Backend | None — fully static SPA |
 
----
+## Features
 
-## Structure du projet
+- **Bilingual** — English / French toggle, with all copy centralized in `src/data/translations.js` (no hardcoded UI strings)
+- **Light / dark theme** — persisted to `localStorage`, syncs the browser's `theme-color` meta tag
+- **Fully responsive** — mobile, tablet, and desktop layouts
+- **Animated sections** — scroll-triggered reveals via Framer Motion
+- **SEO-ready** — per-language `<title>`/meta description sync, Open Graph + Twitter Card tags, JSON-LD `Person` schema, `robots.txt`
+- **Accessible** — semantic HTML, localized `aria-label`s, keyboard-navigable controls, WCAG AA color contrast
+
+## Project Structure
 
 ```
 src/
-  assets/           # Images et ressources statiques
-  components/
-    Header.jsx      # Navigation sticky avec menu mobile
-    Hero.jsx        # Section hero plein écran
-    About.jsx       # À propos + formation
-    Timeline.jsx    # Timeline des expériences
-    Skills.jsx      # Grille des compétences
-    Projects.jsx    # Cards projets
-    Services.jsx    # Cards services freelance
-    Contact.jsx     # Section contact
-    Footer.jsx      # Pied de page
-  data/
-    experiences.js  # Timeline et formation
-    skills.js       # Catégories de compétences
-    projects.js     # Projets à mettre en avant
-    services.js     # Services freelance
-  App.jsx
-  main.jsx
-  index.css
+  components/     # One component per section (Header, Hero, About, Timeline, Skills, Projects, Services, Contact, Footer)
+  context/        # ThemeContext (dark/light) and LanguageContext (en/fr)
+  data/           # Structural data (experiences, projects, skills, services) + all translated copy
+  lib/            # Shared utilities (Framer Motion variant factories)
+  App.jsx, main.jsx, index.css
+public/           # Static assets served as-is (favicon, robots.txt)
 ```
 
----
+## Installation
 
-## Ajouter la photo de profil
+Requires [Node.js](https://nodejs.org/) 18+ and npm.
 
-1. Placez votre photo dans `src/assets/` (ex: `photo.jpg`)
-2. Dans `src/components/Hero.jsx`, remplacez le bloc `{/* Initials fallback */}` par :
-
-```jsx
-import photo from '../assets/photo.jpg'
-
-// Dans le JSX :
-<img src={photo} alt="Douaa Yazidi" className="w-full h-full object-cover" />
+```bash
+git clone https://github.com/Douaa-cod/douaa-portfolio.git
+cd douaa-portfolio
+npm install
 ```
 
----
+## Development
 
-## Déploiement
+```bash
+npm run dev
+```
 
-### Vercel (recommandé)
+Starts the Vite dev server with hot module reload at `http://localhost:5173`.
 
-1. Créer un repo GitHub et y pousser le projet
-2. Connecter le repo sur [vercel.com](https://vercel.com)
-3. Build command : `npm run build`
-4. Output directory : `dist`
-5. Déployer
-
-### Netlify
-
-1. Connecter le repo sur [netlify.com](https://netlify.com)
-2. Build command : `npm run build`
-3. Publish directory : `dist`
-4. Déployer
-
-### Serveur classique (Nginx / Apache)
+## Build
 
 ```bash
 npm run build
-# Uploader le contenu de dist/ sur le serveur
 ```
 
-Configuration Nginx minimale :
+Produces an optimized production build in `dist/`. Preview it locally with:
+
+```bash
+npm run preview
+```
+
+## Deployment
+
+### Vercel (recommended)
+
+1. Push the repository to GitHub.
+2. Import the project on [vercel.com](https://vercel.com).
+3. Build command: `npm run build` — Output directory: `dist`.
+
+### Netlify
+
+1. Import the repository on [netlify.com](https://netlify.com).
+2. Build command: `npm run build` — Publish directory: `dist`.
+
+### Static server (Nginx)
+
+```bash
+npm run build
+# upload the contents of dist/ to your server
+```
 
 ```nginx
 server {
@@ -106,10 +104,11 @@ server {
 }
 ```
 
----
+## License
+
+All rights reserved — see [LICENSE](LICENSE). This code is published for portfolio/demonstration purposes and is not licensed for reuse.
 
 ## Contact
 
-- Email : yazididouaa@gmail.com
-- LinkedIn : https://www.linkedin.com/in/douaa-yazidi-a84862150/
-- Téléphone : +216 51 199 122
+- Email: [yazididouaa@gmail.com](mailto:yazididouaa@gmail.com)
+- LinkedIn: [douaa-yazidi](https://www.linkedin.com/in/douaa-yazidi-a84862150/)
