@@ -72,7 +72,7 @@ export const translations = {
         {
           id: 'freelance',
           role: 'Full-Stack Web Consultant',
-          period: 'Nov 2024 – Present',
+          period: 'Jan 2025 – Present',
           points: [
             'Technical consulting and architecture design',
             'Full-Stack development: WordPress, PHP, React.js, Node.js',
