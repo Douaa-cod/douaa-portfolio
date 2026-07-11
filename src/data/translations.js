@@ -85,7 +85,7 @@ export const translations = {
         {
           id: 'cosa',
           role: 'Full-Stack Web Developer',
-          period: '2025 – Present',
+          period: 'Mar 2025 – Dec 2025',
           points: [
             'Complete redesign of the Cosa agency website with a custom WordPress theme',
             'WordPress multisite architecture for Oaking',
@@ -362,7 +362,7 @@ export const translations = {
         {
           id: 'cosa',
           role: 'Développeuse Web Full-Stack',
-          period: '2025 – Présent',
+          period: 'Mar 2025 – Déc 2025',
           points: [
             "Refonte complète du site de l'agence Cosa avec un thème WordPress sur mesure",
             'Architecture WordPress multisite pour Oaking',
