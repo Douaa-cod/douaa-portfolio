@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { ArrowDown, ExternalLink, Rocket, Sparkles } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
+import { trackEvent } from '../lib/analytics'
 
 const badgeVariants = {
   initial: { opacity: 0, y: 20 },
@@ -89,14 +90,20 @@ export default function Hero() {
               className="flex flex-wrap gap-4 mb-10"
             >
               <button
-                onClick={() => scrollTo('#work')}
+                onClick={() => {
+                  trackEvent({ category: 'CTA', action: 'view_work_click', label: 'Hero - View my work' })
+                  scrollTo('#work')
+                }}
                 className="px-6 py-3 rounded-xl bg-gradient-to-r from-violet-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white font-semibold transition-all duration-200 hover:shadow-xl hover:shadow-violet-500/25 hover:-translate-y-0.5 flex items-center gap-2"
               >
                 {t.hero.cta1}
                 <ExternalLink size={15} />
               </button>
               <button
-                onClick={() => scrollTo('#contact')}
+                onClick={() => {
+                  trackEvent({ category: 'CTA', action: 'lets_talk_click', label: "Hero - Let's talk" })
+                  scrollTo('#contact')
+                }}
                 className="px-6 py-3 rounded-xl border border-violet-300 dark:border-white/15 text-violet-700 dark:text-slate-300 hover:bg-violet-50 dark:hover:bg-white/5 hover:border-violet-400 dark:hover:border-violet-500/50 font-semibold transition-all duration-200 hover:-translate-y-0.5"
               >
                 {t.hero.cta2}

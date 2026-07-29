@@ -1,5 +1,6 @@
 import { ThemeProvider } from './context/ThemeContext'
 import { LanguageProvider } from './context/LanguageContext'
+import { useAnalytics } from './hooks/useAnalytics'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -11,6 +12,8 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 
 export default function App() {
+  useAnalytics()
+
   return (
     <ThemeProvider>
       <LanguageProvider>

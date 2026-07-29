@@ -1,12 +1,18 @@
 import { createContext, useContext, useEffect, useState } from 'react'
 import { translations } from '../data/translations'
+import { trackEvent } from '../lib/analytics'
 
 const LanguageContext = createContext()
 
 export function LanguageProvider({ children }) {
   const [lang, setLang] = useState('en')
 
-  const toggleLang = () => setLang((l) => (l === 'en' ? 'fr' : 'en'))
+  const toggleLang = () =>
+    setLang((l) => {
+      const next = l === 'en' ? 'fr' : 'en'
+      trackEvent({ category: 'Language', action: 'language_change', label: next })
+      return next
+    })
   const t = translations[lang]
 
   useEffect(() => {

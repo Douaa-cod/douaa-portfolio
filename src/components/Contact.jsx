@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { Mail, Linkedin, Phone } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
 import { stagger, fadeUp } from '../lib/motion'
+import { trackEvent } from '../lib/analytics'
 
 const containerVariants = stagger(0.1)
 const itemVariants = fadeUp(22)
@@ -89,6 +90,9 @@ export default function Contact() {
               href={method.href}
               target={method.href.startsWith('http') ? '_blank' : undefined}
               rel="noopener noreferrer"
+              onClick={() =>
+                trackEvent({ category: 'Contact', action: 'contact_method_click', label: method.id })
+              }
               variants={itemVariants}
               whileHover={{ y: -6 }}
               transition={{ duration: 0.2 }}

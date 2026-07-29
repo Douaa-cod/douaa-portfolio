@@ -3,6 +3,7 @@ import { ExternalLink, Lock } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
 import { currentEngagements, featuredProjects } from '../data/projects'
 import { stagger, fadeUp } from '../lib/motion'
+import { trackEvent } from '../lib/analytics'
 
 const containerVariants = stagger(0.09)
 const cardVariants = fadeUp(26)
@@ -20,11 +21,16 @@ const statusBadgeClasses = {
 }
 
 function ProjectCard({ project, t, large = false }) {
+  const handleCardClick = () => {
+    trackEvent({ category: 'Project', action: 'project_click', label: project.title })
+  }
+
   return (
     <motion.div
       variants={cardVariants}
       whileHover={{ y: -6 }}
       transition={{ duration: 0.22 }}
+      onClick={handleCardClick}
       className={`group glass rounded-2xl hover:border-violet-300/50 dark:hover:border-violet-500/30 transition-all duration-300 flex flex-col ${
         large ? 'p-8' : 'p-6'
       }`}
