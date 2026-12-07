@@ -5,13 +5,12 @@ export const experiences = [
     company: 'Freelance',
     isCurrent: true,
     employmentType: 'freelance',
-    tags: ['WordPress', 'PHP', 'React.js', 'Node.js'],
+    tags: ['WordPress', 'PHP', 'React.js', 'Node.js', 'PrestaShop'],
     projects: [
       { label: 'Tumour.me', url: 'https://www.tumour.me/' },
       { label: 'Mission Tech', url: 'https://missiontech.ca/' },
       { label: 'Image de Soie', url: 'https://imagedesoie.com/' },
       { label: 'Massage Boutik', url: 'https://massageboutik.com/' },
-      { label: 'InspireFSL', url: null, confidential: true },
     ],
   },
   {
@@ -26,6 +25,14 @@ export const experiences = [
     ],
   },
   {
+    id: 'balestratv',
+    company: 'BalestraTV',
+    isCurrent: false,
+    employmentType: 'freelance',
+    tags: ['WordPress', 'Custom Theme', 'Responsive'],
+    projects: [{ label: 'InspireFSL', url: null, confidential: true }],
+  },
+  {
     id: 'oncode',
     company: 'OnCode',
     isCurrent: false,
@@ -35,7 +42,7 @@ export const experiences = [
       { label: "Ouest de l'Île", url: 'https://ouestdelile.ca/' },
       { label: 'Foyer du Monde', url: 'http://foyerdumonde.ca/' },
       { label: 'Tonic Performance', url: 'https://tonicperformance.com/' },
-      { label: 'Aliments Amga', url: 'https://tastet.ca/' },
+      { label: 'Aliments Amga', url: 'https://alimentsamga.com/' },
       { label: 'Réseau Ma Clinique', url: null },
     ],
   },

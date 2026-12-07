@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { Mail, Linkedin, Phone } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
+import { profile } from '../data/profile'
 import { stagger, fadeUp } from '../lib/motion'
 import { trackEvent } from '../lib/analytics'
 
@@ -15,8 +16,8 @@ export default function Contact() {
       id: 'email',
       icon: <Mail size={22} />,
       label: t.contact.email,
-      value: 'yazididouaa@gmail.com',
-      href: 'mailto:yazididouaa@gmail.com',
+      value: profile.email,
+      href: `mailto:${profile.email}`,
       accent: {
         border: 'hover:border-violet-300/60 dark:hover:border-violet-500/40',
         icon: 'bg-violet-100 dark:bg-violet-500/15 text-violet-600 dark:text-violet-400 group-hover:bg-violet-200 dark:group-hover:bg-violet-500/25',
@@ -27,8 +28,8 @@ export default function Contact() {
       id: 'linkedin',
       icon: <Linkedin size={22} />,
       label: t.contact.linkedin,
-      value: 'douaa-yazidi',
-      href: 'https://www.linkedin.com/in/douaa-yazidi-a84862150/',
+      value: profile.linkedinHandle,
+      href: profile.linkedinUrl,
       accent: {
         border: 'hover:border-blue-300/60 dark:hover:border-blue-500/40',
         icon: 'bg-blue-100 dark:bg-blue-500/15 text-blue-600 dark:text-blue-400 group-hover:bg-blue-200 dark:group-hover:bg-blue-500/25',
@@ -39,8 +40,8 @@ export default function Contact() {
       id: 'phone',
       icon: <Phone size={22} />,
       label: t.contact.phone,
-      value: '+216 51 199 122',
-      href: 'tel:+21651199122',
+      value: profile.phoneDisplay,
+      href: profile.phoneHref,
       accent: {
         border: 'hover:border-pink-300/60 dark:hover:border-pink-500/40',
         icon: 'bg-pink-100 dark:bg-pink-500/15 text-pink-600 dark:text-pink-400 group-hover:bg-pink-200 dark:group-hover:bg-pink-500/25',

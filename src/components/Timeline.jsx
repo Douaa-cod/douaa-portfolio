@@ -113,6 +113,10 @@ export default function Timeline() {
                     </span>
                   </div>
 
+                  {item.summary && (
+                    <p className="text-sm text-slate-500 dark:text-slate-400 italic mb-3">{item.summary}</p>
+                  )}
+
                   {/* Tech stack */}
                   {item.tags && (
                     <div className="flex flex-wrap gap-1.5 mb-3">

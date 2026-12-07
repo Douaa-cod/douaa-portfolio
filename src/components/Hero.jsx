@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
-import { ArrowDown, ExternalLink, Rocket, Sparkles } from 'lucide-react'
+import { ArrowDown, ExternalLink, MapPin, Rocket, Sparkles } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
+import { withYears } from '../data/profile'
 import { trackEvent } from '../lib/analytics'
 
 const badgeVariants = {
@@ -68,9 +69,19 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.25 }}
-              className="text-sm text-slate-500 dark:text-slate-400 mb-6 font-mono"
+              className="text-sm text-slate-500 dark:text-slate-400 mb-2 font-mono"
             >
               {t.hero.subtitle}
+            </motion.p>
+
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.28 }}
+              className="inline-flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400 mb-6"
+            >
+              <MapPin size={14} className="text-violet-600 dark:text-violet-400" />
+              {t.hero.location}
             </motion.p>
 
             <motion.p
@@ -171,7 +182,7 @@ export default function Hero() {
                 className="absolute -top-4 -left-6 glass rounded-xl px-3 py-2 flex items-center gap-1.5 text-xs font-semibold text-violet-700 dark:text-violet-300"
               >
                 <Rocket size={13} />
-                {t.hero.floatCard1}
+                {withYears(t.hero.floatCard1)}
               </motion.div>
               <motion.div
                 animate={{ y: [4, -4, 4] }}

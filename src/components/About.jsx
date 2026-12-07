@@ -1,23 +1,23 @@
 import { motion } from 'framer-motion'
-import { MapPin, Mail, Phone, Linkedin } from 'lucide-react'
+import { MapPin, Mail, Phone, Linkedin, Download } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
+import { profile, withYears } from '../data/profile'
+import { getCvUrl, cvFileNames } from '../lib/cv'
+import { trackEvent } from '../lib/analytics'
 import { stagger, fadeUp } from '../lib/motion'
 
 const containerVariants = stagger(0.12, 0.05)
 const itemVariants = fadeUp(22, 0.55)
 
 export default function About() {
-  const { t } = useLanguage()
+  const { t, lang } = useLanguage()
+  const cvUrl = getCvUrl(lang)
 
   const contactLinks = [
     { icon: <MapPin size={15} />, text: t.about.location },
-    { icon: <Mail size={15} />, text: 'yazididouaa@gmail.com', href: 'mailto:yazididouaa@gmail.com' },
-    { icon: <Phone size={15} />, text: '+216 51 199 122', href: 'tel:+21651199122' },
-    {
-      icon: <Linkedin size={15} />,
-      text: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/douaa-yazidi-a84862150/',
-    },
+    { icon: <Mail size={15} />, text: profile.email, href: `mailto:${profile.email}` },
+    { icon: <Phone size={15} />, text: profile.phoneDisplay, href: profile.phoneHref },
+    { icon: <Linkedin size={15} />, text: t.contact.linkedin, href: profile.linkedinUrl },
   ]
 
   return (
@@ -58,8 +58,11 @@ export default function About() {
             <motion.p variants={itemVariants} className="text-slate-700 dark:text-slate-300 text-lg leading-relaxed mb-4">
               {t.about.bio1}
             </motion.p>
-            <motion.p variants={itemVariants} className="text-slate-500 dark:text-slate-400 leading-relaxed mb-9">
+            <motion.p variants={itemVariants} className="text-slate-500 dark:text-slate-400 leading-relaxed mb-4">
               {t.about.bio2}
+            </motion.p>
+            <motion.p variants={itemVariants} className="text-slate-500 dark:text-slate-400 leading-relaxed mb-9">
+              {t.about.bio3}
             </motion.p>
 
             <motion.div variants={itemVariants} className="space-y-2.5">
@@ -81,6 +84,19 @@ export default function About() {
                 </div>
               ))}
             </motion.div>
+
+            {cvUrl && (
+              <motion.a
+                variants={itemVariants}
+                href={cvUrl}
+                download={cvFileNames[lang]}
+                onClick={() => trackEvent({ category: 'CV', action: 'cv_download', label: lang })}
+                className="mt-7 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-violet-300 dark:border-white/15 text-violet-700 dark:text-slate-300 hover:bg-violet-50 dark:hover:bg-white/5 hover:border-violet-400 dark:hover:border-violet-500/50 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5"
+              >
+                <Download size={15} />
+                {t.about.downloadCv}
+              </motion.a>
+            )}
           </motion.div>
 
           {/* Stats + domains + education */}
@@ -98,7 +114,7 @@ export default function About() {
                   key={i}
                   className="glass rounded-2xl p-4 text-center hover:-translate-y-1 transition-transform duration-200"
                 >
-                  <p className="text-2xl font-bold text-gradient mb-0.5">{value}</p>
+                  <p className="text-2xl font-bold text-gradient mb-0.5">{withYears(value)}</p>
                   <p className="text-xs text-slate-500 dark:text-slate-400 leading-snug">{label}</p>
                 </div>
               ))}

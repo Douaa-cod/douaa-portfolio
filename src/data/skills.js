@@ -4,8 +4,8 @@ export const expertiseCategories = [
     icon: 'Globe',
     color: 'violet',
     skills: [
-      'Custom Themes', 'Sage Theme', 'Gutenberg', 'Elementor', 'WooCommerce',
-      'ACF Pro', 'WPML', 'WP Rocket', 'Custom Plugins', 'Gravity Forms',
+      'PHP', 'WordPress', 'Custom Themes & Plugins', 'WordPress Multisite', 'Sage',
+      'ACF Pro', 'Gutenberg', 'WPML', 'Elementor', 'Gravity Forms',
     ],
   },
   {
@@ -13,15 +13,15 @@ export const expertiseCategories = [
     icon: 'Code2',
     color: 'indigo',
     skills: [
-      'HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript ES6+', 'TypeScript',
-      'React.js', 'Redux', 'Framer Motion', 'Sass', 'Bootstrap',
+      'JavaScript ES6+', 'TypeScript', 'React.js', 'Redux', 'HTML5', 'CSS3',
+      'Tailwind CSS', 'Bootstrap', 'Sass', 'LESS', 'Framer Motion',
     ],
   },
   {
     id: 'backend',
     icon: 'Server',
     color: 'sky',
-    skills: ['PHP', 'OOP / MVC', 'Node.js', 'Express.js', 'MySQL', 'REST API'],
+    skills: ['Node.js', 'Express.js', 'MySQL', 'OOP', 'MVC', 'REST APIs'],
   },
   {
     id: 'ecommerce',
@@ -33,7 +33,8 @@ export const expertiseCategories = [
     id: 'performance',
     icon: 'Zap',
     color: 'pink',
-    skills: ['Core Web Vitals', 'Lighthouse', 'WP Rocket', 'Image Optimization', 'Caching', 'On-page SEO'],
+    // Localized list: translations.expertise.translatedSkills.performance
+    skillsKey: 'performance',
   },
   {
     id: 'devops',

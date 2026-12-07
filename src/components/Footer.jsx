@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { Linkedin, Mail, Phone, ArrowUp } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
+import { profile } from '../data/profile'
 
 export default function Footer() {
   const { t } = useLanguage()
@@ -8,14 +9,9 @@ export default function Footer() {
   const scrollTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
 
   const socialLinks = [
-    { id: 'email', href: 'mailto:yazididouaa@gmail.com', icon: <Mail size={17} />, label: t.contact.email },
-    {
-      id: 'linkedin',
-      href: 'https://www.linkedin.com/in/douaa-yazidi-a84862150/',
-      icon: <Linkedin size={17} />,
-      label: t.contact.linkedin,
-    },
-    { id: 'phone', href: 'tel:+21651199122', icon: <Phone size={17} />, label: t.contact.phone },
+    { id: 'email', href: `mailto:${profile.email}`, icon: <Mail size={17} />, label: t.contact.email },
+    { id: 'linkedin', href: profile.linkedinUrl, icon: <Linkedin size={17} />, label: t.contact.linkedin },
+    { id: 'phone', href: profile.phoneHref, icon: <Phone size={17} />, label: t.contact.phone },
   ]
 
   return (

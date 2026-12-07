@@ -1,9 +1,9 @@
 export const translations = {
   en: {
     meta: {
-      title: 'Douaa Yazidi — Full-Stack Web Consultant',
+      title: 'Douaa Yazidi | Full Stack Web Developer & Consultant in France',
       description:
-        'Douaa Yazidi — Full-Stack Web Consultant. WordPress, PHP, React.js, Node.js and custom web solutions.',
+        'Full Stack Web Developer and Consultant based in France, specializing in PHP, WordPress, React.js, Node.js and custom web solutions. Open to freelance projects and full-time opportunities.',
     },
     nav: {
       about: 'About',
@@ -21,44 +21,53 @@ export const translations = {
       dark: 'Dark',
     },
     hero: {
-      available: 'Available for freelance',
-      role: 'Full-Stack Web Consultant',
-      subtitle: 'WordPress · PHP · React.js · Node.js',
+      available: 'Open to freelance projects and full-time opportunities',
+      role: 'Full Stack Web Developer & Consultant',
+      subtitle: 'PHP · WordPress · JavaScript · React.js · Node.js',
+      location: 'Based in Île-de-France, France.',
       description:
-        'I build elegant, scalable and high-performing web experiences — from custom WordPress platforms to modern React interfaces and Node.js APIs.',
-      cta1: 'View my work',
-      cta2: "Let's talk",
+        'I design and develop custom, high-performance and scalable web solutions, combining technical expertise, code quality and a strong understanding of business needs. Specializing in PHP, WordPress, JavaScript, React.js and Node.js.',
+      cta1: 'Explore my work',
+      cta2: 'Get in touch',
       badges: ['Freelance', 'WordPress Expert', 'React Developer', 'Full-Stack', 'Deployment'],
-      floatCard1: '8+ years of experience',
+      floatCard1: '{years}+ years of experience',
       floatCard2: '20+ projects delivered',
       scroll: 'Scroll down',
     },
     about: {
       label: '01. About',
       title: 'About me',
-      bio1: 'Full-Stack Web Consultant based in Tunisia. I specialize in custom web platforms built with WordPress, PHP, React.js and Node.js — with a strong focus on performance, clean architecture, and UX.',
-      bio2: 'Working freelance, I partner with companies, agencies and entrepreneurs to create, redesign, and evolve their web presence — from technical strategy to production deployment.',
+      bio1: 'Full Stack Web Developer with professional experience since 2017, specializing in PHP, WordPress and JavaScript. I design and develop custom, high-performance and scalable web solutions.',
+      bio2: 'With a background in agency development and consulting for French and international clients, I contribute to a wide range of projects, from technical design and development to integration, optimization and deployment.',
+      bio3: 'Based in Île-de-France, France, I am open to freelance collaborations and opportunities to join a technical team.',
       domainsTitle: 'What I do',
       domains: [
-        'Technical architecture & consulting',
+        'Technical architecture and consulting',
         'Custom WordPress development',
-        'Modern React.js front-end',
-        'Node.js / Express back-end',
-        'API integration & third-party solutions',
-        'SEO & performance optimization',
-        'Deployment & maintenance',
+        'Full Stack development with PHP, React.js and Node.js',
+        'E-commerce development and maintenance',
+        'CMS migration and maintenance',
+        'API and third-party integrations',
+        'Performance, SEO and UX optimization',
+        'Deployment and application maintenance',
       ],
       educationTitle: 'Education',
       education: [
-        { degree: "Master's in Computer Science", school: 'ENSIT, Tunisia', year: '2017' },
+        { degree: "Master's in Computer Science", school: 'ESSTT, Tunisia', year: '2017' },
         { degree: "Bachelor's in Computer Science", school: 'ESSTT, Tunisia', year: '2014' },
+        {
+          degree: 'Baccalaureate in Experimental Sciences',
+          school: 'Lycée Mahmoud Mesaadi, Tunisia',
+          year: '2010',
+        },
       ],
       stats: [
-        { value: '8+', label: "Years' exp." },
+        { value: '{years}+', label: "Years' exp." },
         { value: '20+', label: 'Projects' },
         { value: '40+', label: 'Technologies' },
       ],
-      location: 'Ariana, Tunisia',
+      location: 'Choisy-le-Roi (94), Île-de-France, France',
+      downloadCv: 'Download my CV',
     },
     experience: {
       label: '02. Experience',
@@ -71,15 +80,18 @@ export const translations = {
       items: [
         {
           id: 'freelance',
-          role: 'Full-Stack Web Consultant',
+          role: 'Full Stack Web Developer & Consultant',
           period: 'Jan 2025 – Present',
+          summary:
+            'International clients.',
           points: [
-            'Technical consulting and architecture design',
-            'Full-Stack development: WordPress, PHP, React.js, Node.js',
-            'Custom websites, redesigns and complex platforms',
-            'Performance, SEO & UX optimization',
-            'API integrations and third-party solutions',
-            'Deployment, maintenance & support',
+            'Technical consulting and web architecture design',
+            'Full Stack development using WordPress, PHP, React.js and Node.js',
+            'Custom website development, redesign and e-commerce solutions',
+            'CMS migrations and upgrades, including PrestaShop',
+            'API and third-party service integrations',
+            'Web performance, database, SEO and UX optimization',
+            'Deployment, troubleshooting, maintenance and feature enhancements',
           ],
         },
         {
@@ -93,6 +105,15 @@ export const translations = {
             'Modular theme development & performance optimization',
             'Front-end and back-end contributions across both projects',
             'GitLab CI/CD pipelines & technical support',
+          ],
+        },
+        {
+          id: 'balestratv',
+          role: 'Web Development Consultant',
+          period: 'Nov 2024 – Feb 2025',
+          points: [
+            'Design and development of a custom WordPress website with a theme built from scratch',
+            'Management and publishing of educational content, fully responsive',
           ],
         },
         {
@@ -125,12 +146,29 @@ export const translations = {
       title: 'Technical expertise',
       subtitle: 'A curated stack built for performance, scalability and maintainability.',
       categoryNames: {
-        wordpress: 'WordPress Engineering',
+        wordpress: 'Core Expertise',
         frontend: 'Front-End Development',
-        backend: 'Back-End Development',
-        ecommerce: 'E-commerce',
-        performance: 'Performance & SEO',
+        backend: 'Back-End & Architecture',
+        ecommerce: 'CMS & E-commerce',
+        performance: 'Maintenance & Optimization',
         devops: 'Deployment & Ops',
+      },
+      categoryNotes: {
+        ecommerce: 'PrestaShop: e-commerce migration and maintenance.',
+      },
+      translatedSkills: {
+        performance: [
+          'CMS migration & upgrades',
+          'Database cleanup & optimization',
+          'Bug fixing',
+          'Application maintenance',
+          'Performance optimization',
+          'Technical SEO',
+          'Core Web Vitals',
+          'Lighthouse',
+          'WP Rocket',
+          'Caching',
+        ],
       },
     },
     work: {
@@ -150,7 +188,6 @@ export const translations = {
       },
       statusNotes: {
         optimization: '+ Optimization',
-        phpUpgrade: '& PHP Upgrade',
       },
       projects: {
         tumour: {
@@ -173,9 +210,9 @@ export const translations = {
         },
         massageboutik: {
           title: 'Massage Boutik',
-          type: 'PrestaShop / Maintenance',
+          type: 'PrestaShop / E-commerce',
           description:
-            'PrestaShop version upgrade, performance optimization and bug fixes for a wellness e-commerce store.',
+            'Maintenance and enhancement of an existing PrestaShop e-commerce platform. Upgrade from version 8.0.4 to 9.1.5, cleanup of statistical database records, bug fixing and development of new features based on client requirements.',
         },
         czam: {
           title: 'Czam',
@@ -224,14 +261,15 @@ export const translations = {
       items: [
         {
           id: 1,
-          title: 'Custom WordPress',
+          title: 'Advanced WordPress Development',
           description:
-            'Custom themes, plugins, ACF Pro, Gutenberg — clean, scalable and built to last.',
+            'Custom themes, plugins, ACF Pro, Gutenberg and multisite — clean, scalable and built to last.',
         },
         {
           id: 2,
-          title: 'Website Redesign',
-          description: 'Modernize your platform: better design, performance and user experience.',
+          title: 'Custom Web Development & Redesign',
+          description:
+            'Tailor-made websites and platform redesigns: better design, performance and user experience.',
         },
         {
           id: 3,
@@ -240,37 +278,54 @@ export const translations = {
         },
         {
           id: 4,
-          title: 'Node.js / Express APIs',
+          title: 'Node.js APIs & Integrations',
           description:
-            'Scalable REST APIs, authentication, database design and production deployment.',
+            'Scalable REST APIs, authentication, database design and third-party service integrations.',
         },
         {
           id: 5,
-          title: 'WooCommerce / PrestaShop',
+          title: 'E-commerce Solutions',
           description:
-            'Full-featured online stores with payment integration and product management.',
+            'Full-featured WooCommerce stores with payment integration and product management.',
         },
         {
           id: 6,
           title: 'Maintenance & Deployment',
-          description: 'Security updates, performance tuning, SEO improvements and server deployment.',
+          description: 'Security updates, corrective and evolutive maintenance, and server deployment.',
+        },
+        {
+          id: 7,
+          title: 'E-commerce Maintenance & Migration',
+          description:
+            'E-commerce platform upgrades, CMS migrations, bug fixing, database optimization and custom feature development.',
+        },
+        {
+          id: 8,
+          title: 'Performance & SEO Optimization',
+          description: 'Core Web Vitals, caching, database tuning and technical SEO improvements.',
+        },
+        {
+          id: 9,
+          title: 'Technical Partner for Agencies',
+          description:
+            'Reliable development support for digital agencies, integrated into your workflow and client projects.',
         },
       ],
     },
     contact: {
       label: '06. Contact',
-      title: 'Have a project?',
+      title: 'Have a project or a career opportunity?',
       titleHighlight: "Let's talk.",
       subtitle:
-        "I'll help you build, redesign and scale your web platform — from strategy to deployment.",
-      available: 'Available for new freelance projects',
+        'Looking for a Full Stack Developer to join your team or a technical partner for your web project? Let’s discuss your needs.',
+      available: 'Open to freelance projects and full-time opportunities',
       email: 'Email',
       phone: 'Phone',
       linkedin: 'LinkedIn',
     },
     footer: {
-      role: 'Full-Stack Web Consultant',
-      location: 'Ariana, Tunisia',
+      role: 'Full Stack Web Developer & Consultant',
+      location: 'Choisy-le-Roi, Île-de-France, France',
       built: 'Built with React + Tailwind',
       backToTop: 'Back to top',
     },
@@ -278,9 +333,9 @@ export const translations = {
 
   fr: {
     meta: {
-      title: 'Douaa Yazidi — Consultante Web Full-Stack',
+      title: 'Douaa Yazidi | Développeuse Full Stack PHP & WordPress en France',
       description:
-        'Douaa Yazidi — Consultante Web Full-Stack. WordPress, PHP, React.js, Node.js et solutions web sur mesure.',
+        'Développeuse Web Full Stack et consultante basée en Île-de-France. Expertise PHP, WordPress, React.js, Node.js, e-commerce et développement web sur mesure. Ouverte aux missions freelance et opportunités professionnelles.',
     },
     nav: {
       about: 'À propos',
@@ -298,44 +353,53 @@ export const translations = {
       dark: 'Sombre',
     },
     hero: {
-      available: 'Disponible pour des missions freelance',
-      role: 'Consultante Web Full-Stack',
-      subtitle: 'WordPress · PHP · React.js · Node.js',
+      available: 'Ouverte aux missions freelance et aux opportunités professionnelles',
+      role: 'Développeuse Web Full Stack & Consultante',
+      subtitle: 'PHP · WordPress · JavaScript · React.js · Node.js',
+      location: 'Basée en Île-de-France, France.',
       description:
-        'Je conçois des expériences web élégantes, scalables et performantes — de WordPress sur mesure aux interfaces React modernes et APIs Node.js.',
-      cta1: 'Voir mes projets',
+        'Je conçois et développe des solutions web sur mesure, performantes et évolutives, en combinant expertise technique, qualité du code et compréhension des besoins métiers. Spécialisée en PHP, WordPress, JavaScript, React.js et Node.js.',
+      cta1: 'Découvrir mes réalisations',
       cta2: 'Me contacter',
       badges: ['Freelance', 'WordPress Expert', 'React Developer', 'Full-Stack', 'Déploiement'],
-      floatCard1: "8+ ans d'expérience",
+      floatCard1: "{years}+ ans d'expérience",
       floatCard2: '20+ projets livrés',
       scroll: 'Défiler',
     },
     about: {
       label: '01. À propos',
       title: 'Qui suis-je ?',
-      bio1: "Consultante Web Full-Stack basée en Tunisie. Spécialisée dans les plateformes web sur mesure avec WordPress, PHP, React.js et Node.js — focus sur la performance, l'architecture propre et l'UX.",
-      bio2: "En freelance, j'accompagne entreprises, agences et entrepreneurs dans la création, la refonte et l'évolution de leur présence web — de la stratégie technique au déploiement.",
+      bio1: 'Développeuse Web Full Stack depuis 2017, spécialisée en PHP, WordPress et JavaScript, je conçois et développe des solutions web sur mesure, performantes et évolutives.',
+      bio2: "Forte d'une expérience en agence et en consulting auprès de clients français et internationaux, j'interviens sur des projets variés, de la conception technique au déploiement, en passant par le développement, l'intégration et l'optimisation.",
+      bio3: "Basée en Île-de-France, je suis ouverte aux collaborations freelance ainsi qu'aux opportunités de rejoindre une équipe technique.",
       domainsTitle: 'Ce que je fais',
       domains: [
         'Architecture technique et conseil',
         'Développement WordPress sur mesure',
-        'Front-end React.js moderne',
-        'Back-end Node.js / Express',
-        'Intégration API et solutions tierces',
-        'Optimisation SEO & performance',
-        'Déploiement et maintenance',
+        'Développement Full Stack PHP, React.js et Node.js',
+        'Développement et maintenance e-commerce',
+        'Migration et maintenance de CMS',
+        "Intégration d'API et de solutions tierces",
+        'Optimisation des performances, SEO et UX',
+        'Déploiement et maintenance applicative',
       ],
       educationTitle: 'Formation',
       education: [
-        { degree: 'Master de Recherche en Informatique', school: 'ENSIT, Tunisie', year: '2017' },
+        { degree: 'Master de Recherche en Informatique', school: 'ESSTT, Tunisie', year: '2017' },
         { degree: 'Licence Fondamentale en Informatique', school: 'ESSTT, Tunisie', year: '2014' },
+        {
+          degree: 'Baccalauréat, section Sciences expérimentales',
+          school: 'Lycée Mahmoud Mesaadi, Tunisie',
+          year: '2010',
+        },
       ],
       stats: [
-        { value: '8+', label: "Ans d'exp." },
+        { value: '{years}+', label: "Ans d'exp." },
         { value: '20+', label: 'Projets' },
         { value: '40+', label: 'Technologies' },
       ],
-      location: 'Ariana, Tunisie',
+      location: 'Choisy-le-Roi (94), Île-de-France, France',
+      downloadCv: 'Télécharger mon CV',
     },
     experience: {
       label: '02. Parcours',
@@ -348,15 +412,18 @@ export const translations = {
       items: [
         {
           id: 'freelance',
-          role: 'Consultante Web Full-Stack',
+          role: 'Consultante & Développeuse Web Full Stack',
           period: 'Jan 2025 – Présent',
+          summary:
+            'Clients internationaux.',
           points: [
-            "Conseil technique et conception d'architecture",
-            'Développement Full-Stack : WordPress, PHP, React.js, Node.js',
-            'Sites sur mesure, refontes et plateformes complexes',
-            'Optimisation performance, SEO & UX',
-            'Intégrations API et solutions tierces',
-            'Déploiement, maintenance et support',
+            "Conseil technique et conception d'architectures web",
+            'Développement Full Stack : WordPress, PHP, React.js et Node.js',
+            'Création et refonte de sites sur mesure et de plateformes e-commerce',
+            'Migration et mise à niveau de CMS, notamment PrestaShop',
+            "Intégration d'API et de solutions tierces",
+            "Optimisation des performances, des bases de données, du SEO et de l'UX",
+            'Déploiement, maintenance corrective et évolutive',
           ],
         },
         {
@@ -370,6 +437,15 @@ export const translations = {
             'Développement de thèmes modulaires & optimisation des performances',
             'Contributions front-end et back-end sur les deux projets',
             'Pipelines GitLab CI/CD & support technique',
+          ],
+        },
+        {
+          id: 'balestratv',
+          role: 'Consultante en développement Web',
+          period: 'Nov 2024 – Févr 2025',
+          points: [
+            "Conception d'un site WordPress sur mesure, avec thème développé from scratch",
+            'Gestion et diffusion de contenus pédagogiques, en version responsive',
           ],
         },
         {
@@ -403,12 +479,29 @@ export const translations = {
       subtitle:
         "Un ensemble d'outils choisis pour la performance, la scalabilité et la maintenabilité.",
       categoryNames: {
-        wordpress: 'WordPress Avancé',
+        wordpress: 'Expertise principale',
         frontend: 'Développement Front-End',
-        backend: 'Développement Back-End',
-        ecommerce: 'E-commerce',
-        performance: 'Performance & SEO',
+        backend: 'Back-End & Architecture',
+        ecommerce: 'CMS & E-commerce',
+        performance: 'Maintenance & Optimisation',
         devops: 'Déploiement & Ops',
+      },
+      categoryNotes: {
+        ecommerce: 'PrestaShop : migration et maintenance e-commerce.',
+      },
+      translatedSkills: {
+        performance: [
+          'Migration & mise à niveau de CMS',
+          'Nettoyage & optimisation de bases de données',
+          "Correction d'anomalies",
+          'Maintenance applicative',
+          'Optimisation des performances',
+          'SEO technique',
+          'Core Web Vitals',
+          'Lighthouse',
+          'WP Rocket',
+          'Mise en cache',
+        ],
       },
     },
     work: {
@@ -428,7 +521,6 @@ export const translations = {
       },
       statusNotes: {
         optimization: '+ Optimisation',
-        phpUpgrade: '& Mise à niveau PHP',
       },
       projects: {
         tumour: {
@@ -451,9 +543,9 @@ export const translations = {
         },
         massageboutik: {
           title: 'Massage Boutik',
-          type: 'PrestaShop / Maintenance',
+          type: 'PrestaShop / E-commerce',
           description:
-            'Mise à niveau PrestaShop, optimisation des performances et corrections pour une boutique bien-être.',
+            "Maintenance et évolution d'une plateforme e-commerce existante sous PrestaShop. Migration de la version 8.0.4 vers 9.1.5, nettoyage des données statistiques, correction d'anomalies et développement de fonctionnalités adaptées aux besoins du client.",
         },
         czam: {
           title: 'Czam',
@@ -502,14 +594,15 @@ export const translations = {
       items: [
         {
           id: 1,
-          title: 'WordPress sur mesure',
-          description: 'Thèmes, plugins, ACF Pro, Gutenberg — propre, scalable et fait pour durer.',
+          title: 'Développement WordPress avancé',
+          description:
+            'Thèmes, plugins, ACF Pro, Gutenberg et multisite — propre, scalable et fait pour durer.',
         },
         {
           id: 2,
-          title: 'Refonte de site',
+          title: 'Développement web sur mesure & refonte',
           description:
-            'Modernisez votre plateforme : meilleur design, performance et expérience utilisateur.',
+            'Sites sur mesure et refontes de plateformes : meilleur design, performance et expérience utilisateur.',
         },
         {
           id: 3,
@@ -518,35 +611,54 @@ export const translations = {
         },
         {
           id: 4,
-          title: 'APIs Node.js / Express',
-          description: 'APIs REST robustes, authentification, base de données et déploiement.',
+          title: 'APIs Node.js & intégrations',
+          description:
+            'APIs REST robustes, authentification, base de données et intégration de services tiers.',
         },
         {
           id: 5,
-          title: 'WooCommerce / PrestaShop',
-          description: 'Boutiques complètes avec intégration paiement et gestion produits.',
+          title: 'Solutions e-commerce',
+          description: 'Boutiques WooCommerce complètes avec intégration paiement et gestion produits.',
         },
         {
           id: 6,
           title: 'Maintenance & Déploiement',
-          description: 'Mises à jour, performance, SEO et déploiement serveur.',
+          description: 'Mises à jour de sécurité, maintenance corrective et évolutive, déploiement serveur.',
+        },
+        {
+          id: 7,
+          title: 'Maintenance & migration e-commerce',
+          description:
+            "Mise à niveau de plateformes e-commerce, migration de CMS, correction d'anomalies, optimisation des bases de données et développement de fonctionnalités personnalisées.",
+        },
+        {
+          id: 8,
+          title: 'Optimisation performance & SEO',
+          description:
+            'Core Web Vitals, mise en cache, optimisation des bases de données et SEO technique.',
+        },
+        {
+          id: 9,
+          title: 'Partenaire technique pour agences',
+          description:
+            'Un renfort de développement fiable pour les agences digitales, intégré à vos process et projets clients.',
         },
       ],
     },
     contact: {
       label: '06. Contact',
-      title: 'Un projet web ?',
+      title: 'Un projet web ou une opportunité professionnelle ?',
       titleHighlight: 'Parlons-en.',
       subtitle:
-        "Je vous accompagne dans la création, la refonte et l'évolution de votre plateforme — de la stratégie au déploiement.",
-      available: 'Disponible pour de nouvelles missions freelance',
+        'Vous recherchez une développeuse Full Stack pour votre équipe ou une partenaire technique pour votre projet web ? Échangeons sur vos besoins.',
+      available: 'Ouverte aux missions freelance et aux opportunités CDI',
       email: 'Email',
       phone: 'Téléphone',
       linkedin: 'LinkedIn',
     },
     footer: {
-      role: 'Consultante Web Full-Stack',
-      location: 'Ariana, Tunisie',
+      role: 'Développeuse Web Full Stack & Consultante',
+      location: 'Choisy-le-Roi, Île-de-France, France',
       built: 'Construit avec React + Tailwind',
       backToTop: 'Retour en haut',
     },

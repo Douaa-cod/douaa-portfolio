@@ -1,6 +1,12 @@
 // Structural data only — titles and descriptions live in translations.js (work.projects)
 export const currentEngagements = [
   {
+    id: 'massageboutik',
+    url: 'https://massageboutik.com/',
+    tags: ['PrestaShop', 'PHP', 'MySQL', 'E-commerce', 'Migration', 'Maintenance'],
+    status: 'maintenance',
+  },
+  {
     id: 'missiontech',
     url: 'https://missiontech.ca/',
     tags: ['WordPress', 'Education', 'Custom Theme'],
@@ -12,13 +18,6 @@ export const currentEngagements = [
     tags: ['WordPress', 'E-commerce', 'Booking'],
     status: 'live',
     statusNote: 'optimization',
-  },
-  {
-    id: 'massageboutik',
-    url: 'https://massageboutik.com/',
-    tags: ['PrestaShop', 'Maintenance', 'E-commerce'],
-    status: 'maintenance',
-    statusNote: 'phpUpgrade',
   },
   {
     id: 'czam',

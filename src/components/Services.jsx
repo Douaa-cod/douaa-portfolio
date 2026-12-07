@@ -1,10 +1,11 @@
 import { motion } from 'framer-motion'
-import { Globe, RefreshCw, Code2, Server, ShoppingCart, Wrench } from 'lucide-react'
+import { Globe, RefreshCw, Code2, Server, ShoppingCart, Wrench, Database, Zap, Handshake } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
+import { profile } from '../data/profile'
 import { serviceIcons } from '../data/services'
 import { stagger, fadeUp } from '../lib/motion'
 
-const iconComponents = { Globe, RefreshCw, Code2, Server, ShoppingCart, Wrench }
+const iconComponents = { Globe, RefreshCw, Code2, Server, ShoppingCart, Wrench, Database, Zap, Handshake }
 
 const cardAccents = [
   { border: 'hover:border-violet-300/60 dark:hover:border-violet-500/30', icon: 'bg-violet-100 dark:bg-violet-500/15 text-violet-600 dark:text-violet-400', glow: 'from-violet-100/80 dark:from-violet-600/15' },
@@ -95,7 +96,7 @@ export default function Services() {
         >
           <p className="text-slate-500 dark:text-slate-400 mb-5 text-sm">{t.services.ctaDesc}</p>
           <a
-            href="mailto:yazididouaa@gmail.com"
+            href={`mailto:${profile.email}`}
             className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-gradient-to-r from-violet-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white font-semibold transition-all duration-200 hover:shadow-xl hover:shadow-violet-400/25 hover:-translate-y-0.5"
           >
             {t.services.cta}

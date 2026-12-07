@@ -89,6 +89,10 @@ export default function Skills() {
           {expertiseCategories.map((category) => {
             const styles = colorStyles[category.color]
             const name = t.expertise.categoryNames[category.id]
+            const skills = category.skillsKey
+              ? t.expertise.translatedSkills[category.skillsKey]
+              : category.skills
+            const note = t.expertise.categoryNotes[category.id]
 
             return (
               <motion.div
@@ -108,7 +112,7 @@ export default function Skills() {
 
                 {/* Skill tags */}
                 <div className="flex flex-wrap gap-1.5">
-                  {category.skills.map((skill) => (
+                  {skills.map((skill) => (
                     <span
                       key={skill}
                       className={`px-2.5 py-1 rounded-lg text-xs font-medium border cursor-default transition-all duration-150 ${styles.tag}`}
@@ -117,6 +121,8 @@ export default function Skills() {
                     </span>
                   ))}
                 </div>
+
+                {note && <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">{note}</p>}
               </motion.div>
             )
           })}

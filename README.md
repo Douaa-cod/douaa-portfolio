@@ -1,8 +1,8 @@
 # Douaa Yazidi — Portfolio
 
-Personal portfolio of **Douaa Yazidi**, Full-Stack Web Consultant specializing in WordPress, PHP, React.js, and Node.js. Built as a fast, bilingual (EN/FR), light/dark single-page application.
+Personal portfolio of **Douaa Yazidi**, Full Stack Web Developer & Consultant based in Île-de-France, specializing in PHP, WordPress, JavaScript, React.js and Node.js. Built as a fast, bilingual (EN/FR), light/dark single-page application.
 
-**Live site:** _add your production URL here once deployed_
+**Live site:** https://www.douaayazidi.com/
 
 ---
 

@@ -19,6 +19,8 @@ export function LanguageProvider({ children }) {
     document.documentElement.lang = lang
     document.title = t.meta.title
     document.querySelector('meta[name="description"]')?.setAttribute('content', t.meta.description)
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', t.meta.title)
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', t.meta.description)
   }, [lang, t])
 
   return (
